@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yumabench"
+version = "0.1.0"
+description = "Validate and stress-test a Bittensor subnet incentive mechanism"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+chain = ["substrate-interface>=1.7"]
+
+[project.scripts]
+yumabench = "yumabench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["yumabench*"]
